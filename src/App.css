@@ -1,38 +1,99 @@
-.App {
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; color: #333; }
+
+.navbar {
+  background: #1a3c6e;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.navbar h1 { font-size: 1.3rem; }
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 0.9rem;
+}
+.navbar nav a:hover { text-decoration: underline; }
+.btn-inscripcion {
+  background: #f0a500;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(135deg, #1a3c6e, #2e75b6);
+  color: white;
   text-align: center;
+  padding: 80px 20px;
+}
+.hero h2 { font-size: 2rem; margin-bottom: 15px; }
+.hero p { font-size: 1.1rem; margin-bottom: 30px; }
+.btn-hero {
+  background: #f0a500;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+.seccion { padding: 60px 80px; }
+.seccion.gris { background: #f4f6f9; }
+.seccion h2 { font-size: 1.8rem; color: #1a3c6e; margin-bottom: 20px; }
+.seccion h3 { color: #2e75b6; margin: 15px 0 5px; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
 }
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  flex: 1;
+  min-width: 200px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.card h3 { color: #1a3c6e; margin-bottom: 10px; }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.formulario {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 15px;
+  max-width: 500px;
+}
+.formulario input,
+.formulario select,
+.formulario textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.formulario button {
+  background: #1a3c6e;
   color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
 }
+.formulario button:hover { background: #2e75b6; }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.footer {
+  background: #1a3c6e;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
 }
